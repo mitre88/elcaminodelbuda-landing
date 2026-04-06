@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte - El Camino del Buda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            color: white;
+        }
+        
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #d4af37 0%, #f4e5c2 100%);
+            border-radius: 24px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #d4af37;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #16213e;
+            margin: 20px 0 10px;
+            font-size: 1.2em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .contact-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .contact-item h3 {
+            margin: 10px 0;
+            color: #1a1a2e;
+        }
+        
+        .contact-item a {
+            color: #d4af37;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .faq-item h3 {
+            color: #1a1a2e;
+            margin-bottom: 10px;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        footer a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+        
+        .version-badge {
+            display: inline-block;
+            background: #d4af37;
+            color: #1a1a2e;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🧘</div>
+            <h1>El Camino del Buda</h1>
+            <p class="subtitle">Tu compañero de meditación y crecimiento espiritual</p>
+            <p style="margin-top: 15px;"><span class="version-badge">Versión 1.0.1</span></p>
+        </header>
+
+        <div class="card">
+            <h2>🙏 Sobre la App</h2>
+            <p><strong>El Camino del Buda</strong> es una aplicación diseñada para guiarte en tu viaje de meditación y mindfulness, inspirada en las enseñanzas budistas milenarias. Nuestra misión es hacer accesibles las prácticas de meditación y la sabiduría del budismo para todos, sin importar tu nivel de experiencia.</p>
+            
+            <h3>Características principales:</h3>
+            <ul class="feature-list">
+                <li><strong>Meditación guiada:</strong> Sesiones de meditación con temporizador y sonidos ambientales</li>
+                <li><strong>Ejercicios de respiración:</strong> Técnicas de respiración consciente para calmar la mente</li>
+                <li><strong>Enseñanzas diarias:</strong> Reflexiones budistas para tu práctica diaria</li>
+                <li><strong>La Vida del Buda:</strong> Explora la historia de Siddhartha Gautama</li>
+                <li><strong>Las Cuatro Nobles Verdades:</strong> Estudia los principios fundamentales del budismo</li>
+                <li><strong>El Noble Óctuple Sendero:</strong> Aprende el camino hacia la iluminación</li>
+                <li><strong>Biblioteca de Dharma:</strong> Accede a charlas y enseñanzas profundas</li>
+                <li><strong>Chat con el Dharma:</strong> Consulta tus dudas espirituales con nuestro asistente de IA</li>
+                <li><strong>Seguimiento de racha:</strong> Mantén tu práctica diaria con recordatorios</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>❓ Preguntas Frecuentes</h2>
+            
+            <div class="faq-item">
+                <h3>¿Cómo empiezo a meditar?</h3>
+                <p>Desde la pestaña "Meditar", puedes elegir entre tres modalidades: Temporizador libre, Ejercicios de respiración guiada, o Meditaciones guiadas. Recomendamos comenzar con los ejercicios de respiración si eres principiante.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>¿Puedo usar la app sin conexión a internet?</h3>
+                <p>Sí, la mayoría de las funcionalidades funcionan sin conexión. Las meditaciones, enseñanzas y todo el contenido educativo están disponibles offline. Solo el chat con el Dharma requiere conexión a internet.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>¿Cómo funciona el seguimiento de racha?</h3>
+                <p>Cada día que completes una sesión de meditación, tu racha aumentará. Mantén tu práctica diaria para construir un hábito sólido. La app te enviará recordatorios amables para ayudarte a mantener tu racha.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>¿Qué es el Chat con el Dharma?</h3>
+                <p>Es una función de IA entrenada con enseñanzas budistas que puede responder tus preguntas sobre meditación, mindfulness y filosofía budista. Disponible en la pestaña "Enseñanzas".</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>¿La app es gratuita?</h3>
+                <p>Sí, El Camino del Buda es completamente gratuita. Creemos que las herramientas de bienestar y crecimiento espiritual deben ser accesibles para todos.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📞 Contacto de Soporte</h2>
+            <p>¿Tienes alguna pregunta, problema o sugerencia? Estamos aquí para ayudarte. Elige la opción que mejor se adapte a tus necesidades:</p>
+            
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email de Soporte</h3>
+                    <p>Respuesta en 24-48 horas</p>
+                    <a href="mailto:soporte@elcaminodelbuda.app">soporte@elcaminodelbuda.app</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">💬</div>
+                    <h3>Reportar un Bug</h3>
+                    <p>Para problemas técnicos</p>
+                    <a href="mailto:bugs@elcaminodelbuda.app">bugs@elcaminodelbuda.app</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">💡</div>
+                    <h3>Sugerencias</h3>
+                    <p>Comparte tus ideas</p>
+                    <a href="mailto:ideas@elcaminodelbuda.app">ideas@elcaminodelbuda.app</a>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <h3>Redes Sociales</h3>
+                    <p>Síguenos para inspiración</p>
+                    <a href="#">@ElCaminoDelBuda</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🔒 Privacidad y Datos</h2>
+            <p>Tu privacidad es importante para nosotros. Todos tus datos de meditación se almacenan localmente en tu dispositivo. No compartimos tu información personal con terceros.</p>
+            <p>Para más información, consulta nuestra <a href="#" style="color: #d4af37;">Política de Privacidad</a>.</p>
+        </div>
+
+        <footer>
+            <p>© 2026 El Camino del Buda. Todos los derechos reservados.</p>
+            <p>Hecho con ❤️ para la comunidad de meditación</p>
+            <p style="margin-top: 15px;">
+                <a href="https://github.com/mitre88/ElCaminoDelBuda">GitHub</a> • 
+                <a href="mailto:soporte@elcaminodelbuda.app">Contacto</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
