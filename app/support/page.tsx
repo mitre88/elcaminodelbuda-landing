@@ -37,12 +37,12 @@ const FAQ_ITEMS = [
   {
     question: "La app tiene anuncios o compras dentro?",
     answer:
-      "La app no tiene publicidad de ningun tipo. Puede incluir compras opcionales dentro de la app para acceder a contenido adicional premium, pero el contenido base es gratuito y sin anuncios.",
+      "La app no tiene publicidad de ningun tipo. Puede incluir compras opcionales dentro de la app para acceder a contenido adicional premium.",
   },
   {
     question: "Con que dispositivos es compatible?",
     answer:
-      "El Camino del Buda es compatible con iPhone e iPad con iOS 17 o superior. Esta optimizada para iOS 18 y iOS 26 con soporte de Liquid Glass nativo.",
+      "El Camino del Buda es compatible con iPhone e iPad con iOS 26 o superior. Esta optimizada para iOS 26 con soporte de Liquid Glass nativo.",
   },
   {
     question: "Como puedo cancelar una suscripcion?",
@@ -231,7 +231,7 @@ function AppInfoSection() {
               ["Nombre", "El Camino del Buda"],
               ["Desarrollador", "Alejandro Hernandez Mitre"],
               ["Version actual", "1.0.0"],
-              ["iOS minimo requerido", "iOS 17.0"],
+              ["iOS minimo requerido", "iOS 26.0"],
               ["Dispositivos compatibles", "iPhone, iPad"],
               ["Idioma", "Espanol"],
               ["Correo de soporte", SUPPORT_EMAIL],

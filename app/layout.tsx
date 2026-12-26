@@ -66,7 +66,7 @@ const structuredData = {
   inLanguage: "es",
   offers: {
     "@type": "Offer",
-    price: "0",
+    price: "1.99",
     priceCurrency: "USD",
   },
   author: {
